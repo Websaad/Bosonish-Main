@@ -1,10 +1,10 @@
 {
   "private": true,
   "scripts": {
-    "dev": "mix watch --hot",
+    "dev": "node init && mix watch --hot",
     "watch": "mix watch",
     "prod": "mix --production",
-    "build": "eslint --fix --ext .js,.vue resources/js && mix --production",
+    "build": "node init && eslint --fix --ext .js,.vue resources/js && mix --production",
     "eslint": "eslint --fix --ext .js,.vue resources/js"
   },
   "dependencies": {
